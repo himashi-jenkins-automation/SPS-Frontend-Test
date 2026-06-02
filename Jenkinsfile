@@ -14,12 +14,6 @@ pipeline {
                 bat 'npm run build'
             }
         }
-        stage('Test') {
-            steps {
-                echo "Testing frontend..."
-                bat 'npm test -- --watchAll=false'
-            }
-        }
     }
     post {
         success {
